@@ -1,7 +1,7 @@
 {
   "ok": true,
   "source": "baostock-history-cache",
-  "generatedAt": "2026-12-17T15:53:00Z",
+  "generatedAt": "2026-12-18T06:47:32Z",
   "lookbackDays": 520,
   "maxSymbols": 180,
   "requestedSymbols": [
@@ -355516,25 +355516,6 @@
       "high60": 8.36,
       "low60": 0.25,
       "rows": [
-        {
-          "date": "2025-07-15",
-          "code": "000004.SZ",
-          "open": 8.8,
-          "high": 8.93,
-          "low": 8.56,
-          "close": 8.72,
-          "preClose": 8.86,
-          "volume": 4162200.0,
-          "amount": 36326164.0,
-          "turnover": 3.2958,
-          "pct": -1.5801,
-          "peTTM": -8.713961,
-          "pbMRQ": 22.050932,
-          "psTTM": 11.367849,
-          "pcfNCFTTM": -60.149497,
-          "tradeStatus": "1",
-          "isST": true
-        },
         {
           "date": "2025-07-16",
           "code": "000004.SZ",
